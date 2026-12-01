@@ -2,6 +2,8 @@
 
 三天冲刺见 [README.md](README.md)。下列七单元保留完整长期大纲；P0先学，P1按时间，P2延后。编号保持稳定。
 
+> 技术专项请优先使用 [Technical Curriculum V2.0](TECHNICAL_CURRICULUM.md)，采用 TECH-Uxx-Lxx 独立编号与五段教学结构。以下原综合课程及编号保留，供销售、动机、行为、情景和长期复习使用。
+
 ## Unit 01 — TI, TSE & Semiconductor Industry
 | Lesson | Topic | Priority |
 |---|---|---|

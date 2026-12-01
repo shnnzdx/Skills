@@ -4,6 +4,9 @@
 
 **入口：[SKILL.md](SKILL.md)** · **完整课程：[CURRICULUM.md](CURRICULUM.md)**
 
+## 技术专项 V2.0（独立学习路径）
+[TECHNICAL_CURRICULUM.md](TECHNICAL_CURRICULUM.md)：六个技术单元、20课（18 P0 + 2 P1）、260分钟技术预算、32道口述验收题。广度优先，按面试问题学习，不做硬件研发推导。下面的18小时综合冲刺保留为总体参考；如技术和销售分开准备，技术部分采用新版专项计划（不是额外叠加18小时）。
+
 ## 1. 核心资料与证据边界
 
 - [Awesome Sales Engineering](https://github.com/vladar107/awesome-sales-engineer)：销售基础、方法论、Discovery、Demo、异议处理、POC、沟通。

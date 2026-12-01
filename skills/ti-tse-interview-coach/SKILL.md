@@ -8,6 +8,9 @@ description: "Coach Texas Instruments Technical Sales Engineer interviews throug
 ## Activation
 Use for TI TSE/technical sales interview preparation, targeted sales knowledge, motivation, behavioral or situational answers, timed reasoning, and mock interviews. Load [README.md](README.md) for the three-day sprint, [CURRICULUM.md](CURRICULUM.md) for the full roadmap and [Evidence-First S&B Interview](../evidence-first-sb-interview/SKILL.md) for mandatory evidence and answer rules.
 
+## Technical-only track (V2.0)
+When the user requests semiconductor, TI products, materials, industry or technical-only preparation, load [TECHNICAL_CURRICULUM.md](TECHNICAL_CURRICULUM.md) and follow its five-part interview-first teaching format, 260-minute sprint, TECH-Uxx-Lxx identifiers, and breadth-first depth. This overrides the generic teaching sequence and time budget for the technical track only. Cover a full unit in one response when requested. Preserve sales/behavioral work in the original track; do not repeat it in technical sessions.
+
 ## Sources and scope
 - Learn from [Awesome Sales Engineering](https://github.com/vladar107/awesome-sales-engineer) and official TI product/career/investor resources.
 - Use the candidate-provided job description, interview invitation, interview experience notes and private story bank when available. Distinguish actual reported questions from coach-generated cases; do not claim a private hiring rubric.
