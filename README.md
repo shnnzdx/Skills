@@ -8,6 +8,7 @@ Reusable skills for a small AI-assisted engineering team, plus evidence-first re
 
 | Skill | Entry | Purpose |
 | --- | --- | --- |
+| **Faithful Content Renderer / 忠实内容呈现** | [`skills/faithful-content-renderer/SKILL.md`](skills/faithful-content-renderer/SKILL.md) | Verbatim user text in ordinary webpage-style Markdown; formatting only by default, summarization only with explicit double-quoted instruction |
 | **GitHub Evidence Harness — Lite** | [`skills/github-evidence-harness/SKILL.md`](skills/github-evidence-harness/SKILL.md) | Quick / Standard / Critical review, real GitHub evidence, simple action boundaries |
 | **Grok Multi-Agent Orchestration — Lite** | [`skills/grok-multi-agent-orchestration/SKILL.md`](skills/grok-multi-agent-orchestration/SKILL.md) | Grok DD, FE/BE/AI/Cloud, QA, Docs, Codex/Cursor with minimal ceremony |
 | **Evidence-First Resume / 结果导向简历** | [`skills/evidence-first-resume/SKILL.md`](skills/evidence-first-resume/SKILL.md) | Bilingual, role-agnostic, evidence-backed resume writing |
