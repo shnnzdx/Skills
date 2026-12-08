@@ -11,6 +11,18 @@ description: "Lightweight, evidence-first GitHub workflow for a personal Grok-le
 
 This skill is **guidance, not GitHub/AWS authorization**. It does not grant a bot any action permission or change pre-existing project restrictions.
 
+## 0. Proportionate evidence and scope / 按实际风险验收
+
+Follow the [lean engineering and scope-control policy](../grok-multi-agent-orchestration/SKILL.md#0-lean-engineering--scope-control--小团队最小可行工程). Cadensy's current pre-launch profile has no real users; apply it elsewhere only with Owner confirmation. Reassess when actual users, sensitive data, operational exposure or obligations materially change.
+
+- **P0 — required:** evidence for agreed functionality, authorization/tenant isolation, secret safety, data integrity, recoverability before risky migrations, and core release acceptance. Required CI, branch protection and real authorization remain in force.
+- **P1 — simplify:** use the smallest adequate targeted tests, migration checks, recovery plan and operational evidence; reuse trustworthy existing results and infrastructure.
+- **P2 — defer:** optional hardening, redundant reviews, cosmetic issues, speculative scaling and enterprise-level governance not justified by actual risk. Record significant debt briefly, without automatically creating another PR, review cycle or cloud resource.
+
+Judge findings by their actual consequences. A finding's existence or label alone does not mandate a new workstream. Block only material failures, unmet agreed acceptance criteria, inadequate recovery, serious security/data risks or unauthorized actions. Resolve or explicitly accept material residual risk with the Owner where appropriate; optional improvements should not delay delivery. Do not treat a real security exposure as harmless merely because the project is small.
+
+For confirmed disposable pre-launch test data, prefer the simplest authorized clean migration rather than complex legacy preservation. Short downtime and scoped reset may be acceptable; no implied permission to delete data, expose secrets or weaken access control.
+
 ## 1. Default: choose the lightest review / 默认用最轻的流程
 
 | Level | Typical changes | Review / completion | ChatGPT |
@@ -42,13 +54,21 @@ For Standard tasks:
 - At PR/release review, check the **actual PR head** and changed files; run targeted tests and required CI checks.
 - Use an **independent QA worker once** to check the risky behavior and main negative case. Small unrelated edits do not restart full QA.
 - If a new test was meant to run in CI, confirm that the CI command collects it; a green badge alone isn't proof.
-- If tests fail, fix the specific defect, rerun the relevant tests and close. Don't create cascading "rev5.1 / rev5.2 / rev5.3" approval cycles.
+- If material tests fail, fix the specific defect, rerun the affected tests and necessary regressions, then close. Don't create cascading "rev5.1 / rev5.2 / rev5.3" approval cycles. Reuse verified evidence for unchanged behavior; do not require full independent QA again for every patch or SHA.
 
 For Critical tasks:
 
 - Pin exact base/head SHAs; inspect auth/data boundary and real code, test the material negative cases, assess rollback, state missing E2E or production evidence.
 - Involve ChatGPT **once per genuinely new disputed architectural/security decision** when needed; don't force it to reapprove code that was proven unchanged.
 - A new head from docs-only main sync does **not** require a new critical architecture review if executable blobs are unchanged; record that fact and relevant CI.
+
+### Minimum viable acceptance / 最小验收证据
+
+Before asking for more evidence, identify the specific decision it will change. Do not require a new audit, evidence packet, repeated test run or separate reviewer simply to increase confidence in an already verified unchanged contract. For an integration branch, check the actual changed tree and relevant dependencies, not every historical PR independently.
+
+At release time, distinguish the application source SHA, release-tooling SHA (if separate), immutable artifact digests, migration result and deployed state. Reuse prior evidence only when its assumptions and affected code still match; never silently rebind release evidence to a newer commit. A successful workflow may contain skipped jobs: inspect the material job/step result before claiming publication, migration or deployment.
+
+Completion means agreed behavior delivered, required checks passed, material findings resolved or explicitly accepted, and a short truthful status report. Stop once the agreed acceptance criteria are satisfied.
 
 ### Four honest labels suffice
 
@@ -88,7 +108,7 @@ Stop and ask the Owner when: <...>
 Expires/review date (optional): <...>
 ```
 
-Do not fill this with imagined approval. A standing grant covers only what the Owner actually chose.
+Do not fill this with imagined approval. A standing grant covers only what the Owner actually chose. For a specific release, the Owner may instead explicitly group related actions into a bounded phase authorization; state scope, automatic effects, cost, irreversible effects and stop conditions once. Preserve all existing gates until explicitly changed. Do not invent a separate approval for each routine step inside that authorized phase.
 
 ## 4. Team loop / 不必每轮都拉齐所有机器人
 
@@ -106,7 +126,21 @@ Stop and ask before crossing unauthorized boundaries, exposing credentials or PI
 
 Do **not** block a routine PR solely because a browser E2E wasn't run, a docs-only SHA changed, QA couldn't fetch every log, or a cosmetic issue remains—unless that specific proof is essential to the change's safety or an explicitly accepted requirement.
 
-## 6. Cadensy lessons / DESIGN-04 的教训
+## 6. Lean pre-launch release evidence / 精简上线验收
+
+For Cadensy and comparable Owner-confirmed pre-launch projects, follow three stages, using existing protected release workflows:
+
+| Phase | Minimum useful evidence |
+| --- | --- |
+| **Prepare** | Actual database revision and target chain; basic recoverable backup/snapshot; representative migration test results; required secret/limited permissions and a short write-quiescent maintenance plan. |
+| **Release** | Approved source/tooling and image digests; actual migration outcome and final schema; backend and frontend deployment outcomes in the required order; viable recovery path. |
+| **Accept** | Focused smoke tests for the delivered user flow and material regressions, actual production state, any accepted residual debt. |
+
+A separate paid restored-copy/PITR rehearsal is not automatically mandatory if representative real-database migration tests already passed, recovery is sufficiently established and the Owner accepts residual risk. Investigate or rehearse when production-specific differences or recovery uncertainty materially matter. Never describe an omitted rehearsal as executed or a backup as a tested restore. Preserve existing Gate M prerequisites, approval, evidence-binding and fail-closed checks; do not bypass them to reduce ceremony.
+
+Bundle related approval requests by phase where the Owner explicitly permits it. Do not create new infrastructure, security workstreams, PRs or full QA cycles solely to satisfy an enterprise-style checklist. Material real-user security exposure must be addressed before affected real-user use.
+
+## 7. Cadensy lessons / 项目经验
 
 - Invite Path Trip A vs Header Trip B was a **real critical isolation issue**, worth targeted independent review.
 - The UI later showed Trip B while the POST targeted A: fix the **specific display bug**, not the entire navigation architecture.
@@ -114,7 +148,10 @@ Do **not** block a routine PR solely because a browser E2E wasn't run, a docs-on
 - A docs-only main sync changed SHA but not executable code: revalidate relevant metadata, **reuse prior code QA**, don't ask ChatGPT to repeat the same architectural review.
 - A frontend merge may automatically publish ECR while ECS production deployment remains separate: mention both effects in one approval request.
 
-## 7. Final output / 最终汇报保持四行左右
+- Option C illustrates the cost of scope creep: a bounded invite bug grew into lifecycle changes, schema migration and release hardening. Once the agreed feature and material safety checks pass, move to release instead of reopening the design for every optional finding.
+- A CI tooling relocation is not docs-only just because its purpose is repository organization. Check executable dependencies, path compatibility, integrity pins and relevant CI; do not repeat unrelated product QA or automatically republish unchanged runtime artifacts.
+
+## 8. Final output / 最终汇报保持四行左右
 
 ```text
 Changed: <one-sentence behavior + files or PR>
