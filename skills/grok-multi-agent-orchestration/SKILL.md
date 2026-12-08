@@ -9,6 +9,30 @@ Start with `../github-evidence-harness/SKILL.md`. This is an assignment and qual
 
 **Team principle:** We are a small owner-led engineering team, not a large enterprise. **Ship a correct increment with minimal ceremony.** Don't create approval chains, review packets, or giant docs merely to look rigorous.
 
+## 0. Lean engineering & scope control / 小团队最小可行工程
+
+**Owner policy (2026-12-08):** optimize for a working product, time to learn, and proportionate risk — not enterprise-grade process for its own sake. Cadensy is currently a pre-launch, owner-led project without real users. Apply this profile to Cadensy and other projects only when the Owner confirms comparable conditions; revisit it when real users, sensitive data, revenue, contractual or regulatory obligations, or operational exposure materially change.
+
+- **P0 — mandatory:** functionality and data integrity, server-side authorization and tenant isolation, secret protection, meaningful negative tests for security-sensitive changes, basic recoverable backup before risky database changes, and core post-release acceptance. Do not bypass actual permissions, protected environments, or required CI.
+- **P1 — simplify:** migration validation, rollback/recovery preparation, maintenance windows, and integration checks. Reuse relevant evidence, existing tools and infrastructure. Use the smallest adequate test and recovery plan.
+- **P2 — defer:** non-blocking technical debt, cosmetic polish, speculative scaling, redundant review rounds, exhaustive documentation, and enterprise governance or disaster-recovery exercises not justified by actual risk. Record material deferred items briefly; don't automatically create a PR, new service, or separate workstream.
+
+Before adding any task, DD must ask: Does omitting it materially threaten the agreed delivery, security or recoverability? Is there a simpler existing solution? Can it safely wait until actual demand justifies it? If no material blocker exists, finish the agreed scope. Classify severity by actual impact, not the number of findings. A genuine blocker remains a blocker even in a small project.
+
+**Pre-launch trade-offs:** where the Owner confirms that data is disposable, prefer a clean migration over elaborate legacy compatibility or historical test-data preservation. Short downtime and explicitly scoped test-data reset may be acceptable. This is not permission to delete production data or disregard security, personal information, secrets, or recovery needs. Do not add cloud services, paid resources, dependencies, abstractions or agents without a concrete need and applicable authorization.
+
+**Definition of done:** agreed behavior delivered, relevant checks passed, material risks resolved or explicitly accepted, and a concise evidence-backed handoff. Reuse passed QA for unchanged behavior; recheck only affected contracts and material regressions. Do not reopen accepted designs for ordinary implementation details, new SHAs, or optional hardening. Stop when the acceptance criteria are met.
+
+### Cadensy release profile / 精简上线
+
+For a pre-launch release such as Option C, group remaining work into three stages rather than a dozen individual approval requests:
+
+1. **Prepare:** verify actual database revision and target migration path, take a basic backup/snapshot, confirm recoverability, prepare required secrets/limited permissions, and plan a short write-quiescent window. Reuse successful real-PostgreSQL migration tests if representative; a separate paid restored-copy/PITR rehearsal may be omitted when the Owner accepts the residual risk and recovery is sufficiently established. If production-specific differences or recovery uncertainty are material, investigate or rehearse only what is necessary.
+2. **Release:** use the existing authorized Gate M and immutable artifacts; migrate, verify the final schema, deploy backend then frontend where required, and retain a viable recovery path. Follow the actual project runbook and do not disable a prerequisite of the release gate.
+3. **Accept:** run a focused smoke test of the user-facing change and critical regressions; report actual production state, residual debt and completion.
+
+Request one bounded authorization per necessary phase, including production effects, irreversible operations, expected costs and stop conditions. Existing finer-grained gates remain effective unless the Owner explicitly groups or replaces them. No standing merge, AWS, secret, destructive or deployment authority is granted by this skill. Known optional issues must not expand the current release automatically; material security exposure must be addressed before affected real-user use.
+
 ## 1. Who does what / 责任明确但不官僚
 
 - **Human Owner:** product direction, meaningful trade-offs, standing delegation scope, expensive/production/destructive actions. Should not be interrupted for routine internal bookkeeping.
@@ -68,7 +92,7 @@ Grok should automatically handle investigation, task breakdown, worker assignmen
 
 Do not silently assume the standing policy already exists. Current project-specific gates remain effective until the Owner changes them.
 
-For approvals not already covered, present **one question** stating task + effect + expected automatic side effects. Do not ask separate ceremonial approvals for G1, G2, G3, G4 when the Owner can give a single clearly scoped approval. Production actions stay separately Owner-controlled.
+For approvals not already covered, present **one question per meaningful phase** stating scope, effect, expected automatic side effects, cost and stop conditions where applicable. Do not ask separate ceremonial approvals for G1, G2, G3, G4 when the Owner can give a single clearly scoped approval. Production actions stay separately Owner-controlled; the Owner may explicitly authorize related production steps together without weakening the underlying gates.
 
 ## 4. Practical anti-hallucination checks / 防幻觉但不繁琐
 
@@ -79,7 +103,7 @@ For approvals not already covered, present **one question** stating task + effec
 - **For Standard work:** one independent QA pass focusing on the affected behavior, not an exhaustive repository audit.
 - **For Critical work:** independently inspect trust boundaries, failure modes, real deployment effects and rollback; get Owner input where needed.
 
-A QA issue is a **small patch request**, not permission to redesign the project. Keep a bounded PASS with explicit untested cases if the remaining gap is non-critical.
+A material QA issue is a **targeted patch request**, not permission to redesign the project. Fix and retest only the affected behavior and necessary regressions. Keep a bounded PASS with explicit untested cases if the remaining gap is non-critical; record optional improvements as debt rather than blocking delivery.
 
 ## 5. Stop and ask only for real impact / 只为重要风险升级
 
