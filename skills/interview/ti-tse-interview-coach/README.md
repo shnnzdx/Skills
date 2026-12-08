@@ -10,7 +10,7 @@
 ## 1. 核心资料与证据边界
 
 - [Awesome Sales Engineering](https://github.com/vladar107/awesome-sales-engineer)：销售基础、方法论、Discovery、Demo、异议处理、POC、沟通。
-- [Evidence-First S&B Interview](../evidence-first-sb-interview/SKILL.md)：事实审计、故事库、岗位能力映射、双语 STAR、情景题和模拟面试。
+- [Evidence-First S&B Interview](../../evidence-first-sb-interview/SKILL.md)：事实审计、故事库、岗位能力映射、双语 STAR、情景题和模拟面试。
 - [TI 职位 25011558](https://careers.ti.com/en/sites/CX/jobs/preview/25011558/)：具体 JD 待确认；以实际邀请和岗位描述优先。
 - [TI 官网](https://www.ti.com/) / [投资者关系](https://investor.ti.com/) / [TI Careers](https://careers.ti.com/)：公司、产品、应用、财务与岗位信息的官方来源。
 - 候选人本地 TI 面经（TI.docx）与既有 Behavioral 题库（16.docx / 16(5).docx）：私有输入，不随公开仓库发布；实际使用时由候选人提供。

@@ -72,6 +72,6 @@ This track is interview-question-driven, not an electronics engineering course. 
 - https://www.semiconductors.org/
 - https://www.wsts.org/
 - https://www.iea.org/
-- See [Evidence-First S&B Interview](../evidence-first-sb-interview/SKILL.md) and [Awesome Sales Engineering](https://github.com/vladar107/awesome-sales-engineer) for evidence and complementary sales principles.
+- See [Evidence-First S&B Interview](../../evidence-first-sb-interview/SKILL.md) and [Awesome Sales Engineering](https://github.com/vladar107/awesome-sales-engineer) for evidence and complementary sales principles.
 
 Day 1 TECH-U01 + U02 (100 min); Day 2 TECH-U03 + U04 (90 min); Day 3 TECH-U05 + U06 + final review (70 min). The optional P1 lessons fit within their unit budgets only if the P0 oral targets are met. 

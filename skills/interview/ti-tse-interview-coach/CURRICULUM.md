@@ -57,7 +57,7 @@
 形成一致真实的个人定位（技术背景、商业分析、客户导向、商业结果责任），不可虚构长期销售志向或经历。重点准备追问：为什么不继续做技术？技术售前与销售指标的区别？为什么认为自己能承受拒绝？缺少什么经验？
 
 ## Unit 04 — Evidence-First Behavioral Interview
-加载 [通用S&B Skill](../evidence-first-sb-interview/SKILL.md) 与 [Story Bank Template](../evidence-first-sb-interview/STORY_BANK_TEMPLATE.md)。以下是能力类型而非已证实的个人故事；真实故事来自候选人私有文档。
+加载 [通用S&B Skill](../../evidence-first-sb-interview/SKILL.md) 与 [Story Bank Template](../../evidence-first-sb-interview/STORY_BANK_TEMPLATE.md)。以下是能力类型而非已证实的个人故事；真实故事来自候选人私有文档。
 
 | ID | Question family | Priority |
 |---|---|---|
