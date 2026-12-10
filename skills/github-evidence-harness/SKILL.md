@@ -11,6 +11,10 @@ description: "Lightweight, evidence-first GitHub workflow for a personal Grok-le
 
 This skill is **guidance, not GitHub/AWS authorization**. It does not grant a bot any action permission or change pre-existing project restrictions.
 
+## Context ROI / 上下文收益（按需）
+
+For instruction sprawl or recurring failures, use [the context audit protocol](references/context-audit.md) and its executable inventory/score helper. Convert enforceable claims to verified tests/types/lints before deleting prose; judge remaining text with isolated blinded ablations. No fabricated evals, automatic deletion or new routine PR gate. Keep human archives and existing authorization intact.
+
 ## 0. Proportionate evidence and scope / 按实际风险验收
 
 Follow the [lean engineering and scope-control policy](../grok-multi-agent-orchestration/SKILL.md#0-lean-engineering--scope-control--小团队最小可行工程). Cadensy's current pre-launch profile has no real users; apply it elsewhere only with Owner confirmation. Reassess when actual users, sensitive data, operational exposure or obligations materially change.

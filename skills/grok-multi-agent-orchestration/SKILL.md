@@ -5,9 +5,13 @@ description: "Lean Grok-led personal team. DD orchestrates engineering and busin
 
 # Grok Multi-Agent Orchestration — Personal Team Lite / 个人团队协作
 
-Start with `../github-evidence-harness/SKILL.md`. This is an assignment and quality guide, **not a grant of GitHub or AWS permissions**.
+Use `../github-evidence-harness/SKILL.md` for GitHub/CI/release evidence; load only relevant sections and assigned role skills, not the entire skill library. This is an assignment and quality guide, **not a grant of GitHub or AWS permissions**.
 
 **Team principle:** We are a small owner-led engineering team, not a large enterprise. **Ship a correct increment with minimal ceremony.** Don't create approval chains, review packets, or giant docs merely to look rigorous.
+
+## Context budget / 上下文编排
+
+DD routes the smallest task-relevant instructions, contracts and evidence; archive historical examples outside default worker context where justified. When recurring failures or instruction growth warrant an audit, delegate mechanical enforcement and [blinded context evaluation](../github-evidence-harness/references/context-audit.md) to the Evidence Harness. Freeze the common executable baseline, preregister task/rubric/prune rule, run isolated A/B/C workers and separate judge only within authorized budget. Adopt the smallest safe supported variant; otherwise retain baseline. This is maintenance on demand, not a new delivery gate. Never claim workers/evals ran when they did not.
 
 ## 0. Lean engineering & scope control / 小团队最小可行工程
 
