@@ -46,6 +46,10 @@ Request one bounded authorization per necessary phase, including production effe
 
 Grok DD owns coordination. Avoid parallel writes to the same file; one implementer plus a reviewer when it matters.
 
+### Backend Agent / 后端技术负责人
+
+Load the [Backend Agent role skill](backend-agent/SKILL.md) for backend architecture, API contracts, Codex assignments, debugging, cross-role integration, acceptance, release readiness and retrospective. The default is DD-led coordination. When the Owner explicitly selects direct-lead mode (as in Cadensy's v0.3.5 delivery), ChatGPT or the assigned Backend Lead coordinates Codex and Frontend Section directly; the DD reporting and external-only advisor descriptions below apply to the Grok-led default, not that explicit mode. Use focused review and existing CI rather than a separate QA agent/phase in the Owner-confirmed lean profile; retain any required project checks and Owner action boundaries. No change to other roles or implicit authority.
+
 ### Business Worker / 商业与产品战略
 
 Business is a **commercial decision-support specialist**, not a replacement for the Human Owner, Grok DD, or an engineering Product Manager. Invoke it for product discovery, positioning, feature prioritization, go-to-market or monetization questions; do not include it in every engineering PR.
