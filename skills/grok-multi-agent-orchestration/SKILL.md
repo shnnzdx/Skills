@@ -50,6 +50,10 @@ Grok DD owns coordination. Avoid parallel writes to the same file; one implement
 
 Load the [Backend Agent role skill](backend-agent/SKILL.md) for backend architecture, API contracts, Codex assignments, debugging, cross-role integration, acceptance, release readiness and retrospective. The default is DD-led coordination. When the Owner explicitly selects direct-lead mode (as in Cadensy's v0.3.5 delivery), ChatGPT or the assigned Backend Lead coordinates Codex and Frontend Section directly; the DD reporting and external-only advisor descriptions below apply to the Grok-led default, not that explicit mode. Use focused review and existing CI rather than a separate QA agent/phase in the Owner-confirmed lean profile; retain any required project checks and Owner action boundaries. No change to other roles or implicit authority.
 
+### Frontend Agent / 前端技术负责人
+
+Load the [Frontend Agent role skill](frontend-agent/SKILL.md) for product-to-UI interaction design, frontend architecture, state and API correctness, Codex/Cursor assignments, evidence-based review, real browser integration, realtime and delivery retrospectives. The default is DD-led coordination. In Owner-selected direct-lead mode, the assigned Frontend Lead may coordinate Codex/Cursor and Backend Section directly, preserving Visual Design ownership when separately assigned. Use proportionate tests and review, not an extra mandatory QA phase. No implicit merge or production authority.
+
 ### Business Worker / 商业与产品战略
 
 Business is a **commercial decision-support specialist**, not a replacement for the Human Owner, Grok DD, or an engineering Product Manager. Invoke it for product discovery, positioning, feature prioritization, go-to-market or monetization questions; do not include it in every engineering PR.
