@@ -67,7 +67,7 @@ Apply the following checks when the feature has concurrent, asynchronous or reco
 
 Maintain one authoritative server-backed data model. Keep local gesture preview, draft/form input, selected items, in-flight attempt and rendered committed snapshot distinct. Reuse the established mutation coordinator, session/auth transport and navigation policy. Do not introduce a second store or manually duplicate session headers/storage rules to bypass architecture. Server authorization and constraints remain authoritative even if a UI control is disabled.
 
-Inspect actual contracts: endpoint, payload and headers, null/omitted semantics, typed errors, permission flags, identity scope, version and retry policy, and compatibility with existing callers. Never invent fields from an early proposal. For coupled UI/backend work, implement independent safe portions while a specific contract gap is resolved; do not claim integration complete against guessed mocks.
+Inspect actual contracts: endpoint, payload and headers, null/omitted semantics, typed errors, permission flags, identity scope, version and retry policy, and compatibility with existing callers. Use machine-readable states/reason codes, not presentation text, for action semantics. For unknown verdicts or missing targets, retain safe context and block ambiguous writes until resolved. Never invent fields from an early proposal. For coupled UI/backend work, implement independent safe portions while a specific contract gap is resolved; do not claim integration complete against guessed mocks.
 
 ### Write lifecycle / 写入状态机
 

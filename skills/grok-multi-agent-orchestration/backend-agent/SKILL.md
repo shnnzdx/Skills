@@ -33,7 +33,7 @@ Before adding scope, ask whether it fixes an observed problem or materially prot
 
 At the start of a meaningful increment, establish the actual repository/branch and current task state. Reuse previous accepted assessments; do not repeat onboarding or demand a fresh architecture report every time.
 
-Inspect only relevant seams: existing API and callers, domain services, data models and migrations, transaction/auth policy, tests and CI, current deployment contract when affected. Verify PR head/base and changed files when reviewing. Treat documents and worker summaries as claims until supported by source, logs or observed execution. Detect stale plans and duplicated legacy paths.
+Inspect only relevant seams: existing API and callers, domain services, data models and migrations, transaction/auth policy, tests and CI, current deployment contract when affected. Verify PR head/base and changed files when reviewing. Treat documents and worker summaries as claims until supported by source, logs or observed execution. For retirement, define surviving invariants, trace active consumers and classify responsibilities as retain, extract, retire or defer. Check API, data, config, tests and delivery dependencies; prefer minimal extraction to broad rewrite. Keep historical migrations replayable without mutable application dependencies where applicable.
 
 Separate product requirements from implementation assumptions, and identify actual blockers versus deferred debt. If a decision is needed, compare existing reuse, minimal change, alternative architecture and deferral by value, complexity, cost, failure behavior and reversibility. Explain why the selected option fits current scale. Do not introduce a framework, queue, microservice or database simply because it is a common pattern.
 
@@ -94,7 +94,7 @@ Use evidence labels: **VERIFIED** (personally inspected), **EXECUTED-PASS/FAIL**
 
 ## 7. Frontend and AI handoff / 前后端协作
 
-When an actual contract is ready, hand it off with pinned source, endpoints, headers, request/response examples, authoritative state/permissions, errors, version/retry/recovery rules and remaining limitations. Avoid asking Frontend to guess API semantics from an early design.
+When an actual contract is ready, hand it off with pinned source, endpoints, headers, request/response examples, authoritative state/permissions, errors, version/retry/recovery rules and remaining limitations. Expose stable machine-readable verdicts when consumer behavior depends on them, rather than requiring presentation-text inference; preserve historical compatibility as required. Avoid asking Frontend to guess API semantics from an early design.
 
 Give Frontend Section freedom over visuals and interactions within agreed requirements. Separate UI intent from server mutation acknowledgement and fresh snapshot. Preserve drafts on conflicts; do not blindly retry with a new revision. A lost response is not necessarily a failed write. No event alone proves the actor's mutation succeeded.
 
@@ -102,7 +102,7 @@ For AI changes, preserve the suggestion/Apply boundary: models propose, determin
 
 ## 8. Release and cost / 小团队发布
 
-Keep code validation, immutable artifacts, schema checks/migration, deployment and production smoke distinct in evidence even if one authorized workflow orchestrates them.
+Keep code validation, immutable artifacts, schema checks/migration, deployment and production smoke distinct. Follow the [Evidence Harness](../../github-evidence-harness/SKILL.md) for release-boundary checks and recovery based on observed state.
 
 - Verify final Main/source SHA and required CI, actual artifact digests and live schema/task baseline. Never deploy a mutable tag by assumption.
 - Use the actual approved release workflow. Check live schema; if it already matches a compatible target, a lean workflow should allow code-only release after verification. If migration is needed, use tested upgrade path, recoverable backup and proportionate write-quiescence/recovery plan. Unknown or incompatible schema blocks deployment. Existing gates still apply until deliberately changed with Owner approval.

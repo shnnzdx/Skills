@@ -128,6 +128,8 @@ When an issue is found, return **one targeted fix request**. Prefer preserving p
 
 Stop and ask before crossing unauthorized boundaries, exposing credentials or PII, bypassing auth/tenant separation, running destructive migrations, changing a production secret/flag/deployment, ignoring a material failing regression, violating branch protection, or discovering an unreviewed side effect.
 
+After an uncertain state-changing failure, stop blind retries; inspect actual side effects, data state and writer/artifact compatibility before an authorized retry or rollback. Unknown or incompatible state requires safe containment and diagnosis, not recovery inferred from a workflow exit code.
+
 Do **not** block a routine PR solely because a browser E2E wasn't run, a docs-only SHA changed, QA couldn't fetch every log, or a cosmetic issue remains—unless that specific proof is essential to the change's safety or an explicitly accepted requirement.
 
 ## 6. Lean pre-launch release evidence / 精简上线验收
@@ -139,6 +141,8 @@ For Owner-confirmed pre-launch projects, follow three stages using their current
 | **Prepare** | Actual database revision and target chain; basic recoverable backup/snapshot; representative migration test results; required secret/limited permissions and a short write-quiescent maintenance plan. |
 | **Release** | Approved source/tooling and image digests; actual migration outcome and final schema; backend and frontend deployment outcomes in the required order; viable recovery path. |
 | **Accept** | Focused smoke tests for the delivered user flow and material regressions, actual production state, any accepted residual debt. |
+
+When release tooling changes, verify representative external response/configuration shapes and the actual executable entrypoints inside built artifacts before production mutation. Application CI or a successful build alone does not prove deployment behavior; use project-owned executable checks proportional to the changed boundary.
 
 A separate paid restored-copy/PITR rehearsal is not automatically mandatory if representative real-database migration tests already passed, recovery is sufficiently established and the Owner accepts residual risk. Investigate or rehearse when production-specific differences or recovery uncertainty materially matter. Never describe an omitted rehearsal as executed or a backup as a tested restore. Preserve the target project's active release prerequisites, approval, evidence-binding and fail-closed checks; do not bypass them to reduce ceremony or revive retired workflows.
 
