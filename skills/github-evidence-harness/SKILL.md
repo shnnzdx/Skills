@@ -1,6 +1,6 @@
 ---
 name: github-evidence-harness
-description: "Lightweight, evidence-first GitHub workflow for a personal Grok-led engineering team. Reduce approval and review overhead: self-check routine changes, use independent QA for meaningful integration risks, and escalate only high-impact security, data or production decisions."
+description: "Personal, evolving agent-engineering experience: reusable GitHub evidence, executable verification and proportionate delivery practices for owner-led projects. Use each target repository’s own harness, contracts, CI and authorization."
 ---
 
 # GitHub Evidence Harness — Personal Team Lite / 个人团队轻量版
@@ -9,7 +9,7 @@ description: "Lightweight, evidence-first GitHub workflow for a personal Grok-le
 
 **Goal:** Move quickly without inventing evidence. **Do not copy big-company approval procedures into everyday personal-project work.** A short, verified result is better than repeated 20-page reviews.
 
-This skill is **guidance, not GitHub/AWS authorization**. It does not grant a bot any action permission or change pre-existing project restrictions.
+This skill is the Owner's evolving personal engineering experience, not a universal standard, a project harness, or GitHub/AWS authorization. Each repository owns its architecture, Feature Map, CLI, fixtures, tests, CI, runbooks and actual permissions. Reuse the method, not another project's implementation or historical release gates. Inspect the target repository's current contract first.
 
 ## Context ROI / 上下文收益（按需）
 
@@ -17,7 +17,7 @@ For instruction sprawl or recurring failures, use [the context audit protocol](r
 
 ## 0. Proportionate evidence and scope / 按实际风险验收
 
-Follow the [lean engineering and scope-control policy](../grok-multi-agent-orchestration/SKILL.md#0-lean-engineering--scope-control--小团队最小可行工程). Cadensy's current pre-launch profile has no real users; apply it elsewhere only with Owner confirmation. Reassess when actual users, sensitive data, operational exposure or obligations materially change.
+Follow the [lean engineering and scope-control policy](../grok-multi-agent-orchestration/SKILL.md#0-lean-engineering--scope-control--小团队最小可行工程). Use the lean pre-launch profile only when the Owner confirms the target project's conditions. Reassess when actual users, sensitive data, operational exposure or obligations materially change.
 
 - **P0 — required:** evidence for agreed functionality, authorization/tenant isolation, secret safety, data integrity, recoverability before risky migrations, and core release acceptance. Required CI, branch protection and real authorization remain in force.
 - **P1 — simplify:** use the smallest adequate targeted tests, migration checks, recovery plan and operational evidence; reuse trustworthy existing results and infrastructure.
@@ -55,7 +55,7 @@ For Quick tasks, the minimum is:
 
 For Standard tasks:
 
-- At PR/release review, check the **actual PR head** and changed files; run targeted tests and required CI checks.
+- Bind verification to the requested repository/ref and exact SHA before interpreting findings; inspect the actual changed tree, run targeted tests and required CI checks. If the checkout differs, use an authorized clean isolated worktree rather than overwrite dirty work. A missing tool on an old branch is not a current-project defect.
 - Use an **independent QA worker once** to check the risky behavior and main negative case. Small unrelated edits do not restart full QA.
 - If a new test was meant to run in CI, confirm that the CI command collects it; a green badge alone isn't proof.
 - If material tests fail, fix the specific defect, rerun the affected tests and necessary regressions, then close. Don't create cascading "rev5.1 / rev5.2 / rev5.3" approval cycles. Reuse verified evidence for unchanged behavior; do not require full independent QA again for every patch or SHA.
@@ -132,7 +132,7 @@ Do **not** block a routine PR solely because a browser E2E wasn't run, a docs-on
 
 ## 6. Lean pre-launch release evidence / 精简上线验收
 
-For Cadensy and comparable Owner-confirmed pre-launch projects, follow three stages, using existing protected release workflows:
+For Owner-confirmed pre-launch projects, follow three stages using their current protected release workflows:
 
 | Phase | Minimum useful evidence |
 | --- | --- |
@@ -140,20 +140,15 @@ For Cadensy and comparable Owner-confirmed pre-launch projects, follow three sta
 | **Release** | Approved source/tooling and image digests; actual migration outcome and final schema; backend and frontend deployment outcomes in the required order; viable recovery path. |
 | **Accept** | Focused smoke tests for the delivered user flow and material regressions, actual production state, any accepted residual debt. |
 
-A separate paid restored-copy/PITR rehearsal is not automatically mandatory if representative real-database migration tests already passed, recovery is sufficiently established and the Owner accepts residual risk. Investigate or rehearse when production-specific differences or recovery uncertainty materially matter. Never describe an omitted rehearsal as executed or a backup as a tested restore. Preserve existing Gate M prerequisites, approval, evidence-binding and fail-closed checks; do not bypass them to reduce ceremony.
+A separate paid restored-copy/PITR rehearsal is not automatically mandatory if representative real-database migration tests already passed, recovery is sufficiently established and the Owner accepts residual risk. Investigate or rehearse when production-specific differences or recovery uncertainty materially matter. Never describe an omitted rehearsal as executed or a backup as a tested restore. Preserve the target project's active release prerequisites, approval, evidence-binding and fail-closed checks; do not bypass them to reduce ceremony or revive retired workflows.
 
 Bundle related approval requests by phase where the Owner explicitly permits it. Do not create new infrastructure, security workstreams, PRs or full QA cycles solely to satisfy an enterprise-style checklist. Material real-user security exposure must be addressed before affected real-user use.
 
-## 7. Cadensy lessons / 项目经验
+## 7. Learn from real work / 个人经验沉淀
 
-- Invite Path Trip A vs Header Trip B was a **real critical isolation issue**, worth targeted independent review.
-- The UI later showed Trip B while the POST targeted A: fix the **specific display bug**, not the entire navigation architecture.
-- New tests initially weren't collected by CI: check the actual test entry when adding tests.
-- A docs-only main sync changed SHA but not executable code: revalidate relevant metadata, **reuse prior code QA**, don't ask ChatGPT to repeat the same architectural review.
-- A frontend merge may automatically publish ECR while ECS production deployment remains separate: mention both effects in one approval request.
+Use the target project's own harness first: discover → targeted checks → real runtime when needed → diagnose → repair → reverify. Prefer architecture, typed interfaces, negative tests and CI over new reminders. Distinguish product defects, harness defects, environment blockers and obsolete findings; keep release acceptance separate from a new local test result.
 
-- Option C illustrates the cost of scope creep: a bounded invite bug grew into lifecycle changes, schema migration and release hardening. Once the agreed feature and material safety checks pass, move to release instead of reopening the design for every optional finding.
-- A CI tooling relocation is not docs-only just because its purpose is repository organization. Check executable dependencies, path compatibility, integrity pins and relevant CI; do not repeat unrelated product QA or automatically republish unchanged runtime artifacts.
+Extract only transferable practices after real use: record problem, root cause, smallest intervention, observed evidence, applicability and limitations. Mark untested ideas as candidates; do not claim token savings, browser success or causal benefit without evidence. Promote generic helpers only when reuse is justified; keep project-specific code, commands and historical records in their owning repository. No required second project or big retrospective to capture a useful lesson. See [personal experience notes (on demand)](references/personal-engineering-experience.md).
 
 ## 8. Final output / 最终汇报保持四行左右
 

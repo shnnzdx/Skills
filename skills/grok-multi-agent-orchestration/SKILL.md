@@ -1,21 +1,21 @@
 ---
 name: grok-multi-agent-orchestration
-description: "Lean Grok-led personal team. DD orchestrates engineering and business specialists; ChatGPT serves as an external technical and commercial strategic decision advisor, while the Human Owner retains final authority. Routine delivery stays lightweight."
+description: "The Owner’s evolving personal multi-agent engineering playbook: Grok DD coordinates relevant specialists; ChatGPT offers independent technical and commercial advice; the Human Owner retains final authority. Adapt to each project’s own harness and risk."
 ---
 
 # Grok Multi-Agent Orchestration — Personal Team Lite / 个人团队协作
 
-Use `../github-evidence-harness/SKILL.md` for GitHub/CI/release evidence; load only relevant sections and assigned role skills, not the entire skill library. This is an assignment and quality guide, **not a grant of GitHub or AWS permissions**.
+Use `../github-evidence-harness/SKILL.md` for GitHub/CI/release evidence; load only relevant sections and assigned role skills, not the entire skill library. This is the Owner's evolving personal orchestration experience, not a project-specific harness, universal standard, or grant of GitHub/AWS permissions. Each project owns its implementation, executable checks, active contracts and real authorization.
 
 **Team principle:** We are a small owner-led engineering team, not a large enterprise. **Ship a correct increment with minimal ceremony.** Don't create approval chains, review packets, or giant docs merely to look rigorous.
 
 ## Context budget / 上下文编排
 
-DD routes the smallest task-relevant instructions, contracts and evidence; archive historical examples outside default worker context where justified. When recurring failures or instruction growth warrant an audit, delegate mechanical enforcement and [blinded context evaluation](../github-evidence-harness/references/context-audit.md) to the Evidence Harness. Freeze the common executable baseline, preregister task/rubric/prune rule, run isolated A/B/C workers and separate judge only within authorized budget. Adopt the smallest safe supported variant; otherwise retain baseline. This is maintenance on demand, not a new delivery gate. Never claim workers/evals ran when they did not.
+DD first binds each assignment to the intended repository/ref and exact SHA, discovers the repository-owned harness, and routes the smallest task-relevant instructions, contracts and evidence. Workers use its actual discovery and verification entry points; if missing, use existing source/tests and record the gap rather than importing another project's commands. Archive historical examples outside default worker context. When recurring failures or instruction growth warrant an audit, delegate mechanical enforcement and [blinded context evaluation](../github-evidence-harness/references/context-audit.md) to the Evidence Harness. Freeze the common executable baseline, preregister task/rubric/prune rule, run isolated A/B/C workers and separate judge only within authorized budget. Adopt the smallest safe supported variant; otherwise retain baseline. This is maintenance on demand, not a new delivery gate. Never claim workers/evals ran when they did not. At closeout, extract a reusable lesson only when it addresses a real problem or clearly labeled hypothesis; keep implementation and evidence in the originating project. Follow the Evidence Harness learning rule, not a mandatory new phase.
 
 ## 0. Lean engineering & scope control / 小团队最小可行工程
 
-**Owner policy (2026-12-08):** optimize for a working product, time to learn, and proportionate risk — not enterprise-grade process for its own sake. Cadensy is currently a pre-launch, owner-led project without real users. Apply this profile to Cadensy and other projects only when the Owner confirms comparable conditions; revisit it when real users, sensitive data, revenue, contractual or regulatory obligations, or operational exposure materially change.
+**Owner policy (2026-12-08):** optimize for a working product, time to learn, and proportionate risk — not enterprise-grade process for its own sake. Use the lean pre-launch profile only for Owner-confirmed projects with comparable conditions; revisit it when real users, sensitive data, revenue, contractual or regulatory obligations, or operational exposure materially change. Cadensy is the originating example, not a permanent assumption about every project.
 
 - **P0 — mandatory:** functionality and data integrity, server-side authorization and tenant isolation, secret protection, meaningful negative tests for security-sensitive changes, basic recoverable backup before risky database changes, and core post-release acceptance. Do not bypass actual permissions, protected environments, or required CI.
 - **P1 — simplify:** migration validation, rollback/recovery preparation, maintenance windows, and integration checks. Reuse relevant evidence, existing tools and infrastructure. Use the smallest adequate test and recovery plan.
@@ -27,12 +27,12 @@ Before adding any task, DD must ask: Does omitting it materially threaten the ag
 
 **Definition of done:** agreed behavior delivered, relevant checks passed, material risks resolved or explicitly accepted, and a concise evidence-backed handoff. Reuse passed QA for unchanged behavior; recheck only affected contracts and material regressions. Do not reopen accepted designs for ordinary implementation details, new SHAs, or optional hardening. Stop when the acceptance criteria are met.
 
-### Cadensy release profile / 精简上线
+### Lean pre-launch release profile / 精简上线
 
-For a pre-launch release such as Option C, group remaining work into three stages rather than a dozen individual approval requests:
+For an Owner-confirmed pre-launch release, group remaining work into three stages rather than a dozen individual approval requests:
 
 1. **Prepare:** verify actual database revision and target migration path, take a basic backup/snapshot, confirm recoverability, prepare required secrets/limited permissions, and plan a short write-quiescent window. Reuse successful real-PostgreSQL migration tests if representative; a separate paid restored-copy/PITR rehearsal may be omitted when the Owner accepts the residual risk and recovery is sufficiently established. If production-specific differences or recovery uncertainty are material, investigate or rehearse only what is necessary.
-2. **Release:** use the existing authorized Gate M and immutable artifacts; migrate, verify the final schema, deploy backend then frontend where required, and retain a viable recovery path. Follow the actual project runbook and do not disable a prerequisite of the release gate.
+2. **Release:** use the project's current authorized release workflow and immutable artifacts where applicable; migrate, verify the final schema, deploy backend then frontend where required, and retain a viable recovery path. Follow the actual project runbook and do not disable a prerequisite of the release gate.
 3. **Accept:** run a focused smoke test of the user-facing change and critical regressions; report actual production state, residual debt and completion.
 
 Request one bounded authorization per necessary phase, including production effects, irreversible operations, expected costs and stop conditions. Existing finer-grained gates remain effective unless the Owner explicitly groups or replaces them. No standing merge, AWS, secret, destructive or deployment authority is granted by this skill. Known optional issues must not expand the current release automatically; material security exposure must be addressed before affected real-user use.
