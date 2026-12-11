@@ -9,6 +9,7 @@ Reusable skills for a small AI-assisted engineering team, plus evidence-first re
 | Skill | Entry | Purpose |
 | --- | --- | --- |
 | **Faithful Content Renderer / 忠实内容呈现** | [`skills/faithful-content-renderer/SKILL.md`](skills/faithful-content-renderer/SKILL.md) | Verbatim user text in ordinary webpage-style Markdown; formatting only by default, summarization only with explicit double-quoted instruction |
+| **Personal Agent Engineering Curator / 个人工程经验维护** | [`skills/personal-agent-engineering-curator/SKILL.md`](skills/personal-agent-engineering-curator/SKILL.md) | Resume the Curator role in a new session; distill project evidence, maintain Skills, and advise on project-owned harnesses |
 | **GitHub Evidence Harness — Lite** | [`skills/github-evidence-harness/SKILL.md`](skills/github-evidence-harness/SKILL.md) | Quick / Standard / Critical review, real GitHub evidence, simple action boundaries |
 | **Grok Multi-Agent Orchestration — Lite** | [`skills/grok-multi-agent-orchestration/SKILL.md`](skills/grok-multi-agent-orchestration/SKILL.md) | Grok DD, Product/FE/BE/AI/Cloud, QA, Docs, Codex/Cursor with minimal ceremony |
 | **Backend Agent / 后端技术负责人** | [`skills/grok-multi-agent-orchestration/backend-agent/SKILL.md`](skills/grok-multi-agent-orchestration/backend-agent/SKILL.md) | Backend architecture, direct Codex coordination (when Owner-selected), API handoff, debugging, evidence, lean release and interview archive |
@@ -36,6 +37,8 @@ Only use the checks needed for this change. Report real evidence, not a stack of
 ## How to use / 使用方法
 
 **Grok:** Load the GitHub Harness and Multi-Agent Skill. Provide repo, goal and any previously approved action scope. DD assigns only needed workers, uses the lowest appropriate review level, and gives a **four-to-five-line status**.
+
+**Skills maintenance / new session:** Load the [Personal Agent Engineering Curator](skills/personal-agent-engineering-curator/SKILL.md) and provide the relevant project/task/PR or new engineering question. The repository, not the old chat, is the durable source of experience. Invoke only when useful; this is not a delivery gate.
 
 **Resume:** Load the standalone [bilingual Resume Skill](skills/evidence-first-resume/SKILL.md) or [English guide](skills/evidence-first-resume/SKILL.en.md) with the candidate's evidence and requested language/length. The former root-level duplicates were removed; these `skills/evidence-first-resume/` files are the canonical sources.
 
