@@ -152,7 +152,7 @@ Bundle related approval requests by phase where the Owner explicitly permits it.
 
 Use the target project's own harness first: discover → targeted checks → real runtime when needed → diagnose → repair → reverify. Prefer architecture, typed interfaces, negative tests and CI over new reminders. Distinguish product defects, harness defects, environment blockers and obsolete findings; keep release acceptance separate from a new local test result.
 
-Extract only transferable practices after real use: record problem, root cause, smallest intervention, observed evidence, applicability and limitations. Mark untested ideas as candidates; do not claim token savings, browser success or causal benefit without evidence. Promote generic helpers only when reuse is justified; keep project-specific code, commands and historical records in their owning repository. No required second project or big retrospective to capture a useful lesson. See [personal experience notes (on demand)](references/personal-engineering-experience.md).
+Extract only transferable practices after real use: record problem, root cause, smallest intervention, observed evidence, applicability and limitations. Mark untested ideas as candidates; do not claim token savings, browser success or causal benefit without evidence. Promote generic helpers only when reuse is justified; keep project-specific code, commands and historical records in their owning repository. No required second project or big retrospective to capture a useful lesson. See [personal experience notes (on demand)](references/personal-engineering-experience.md). For cross-project review or Skills maintenance, invoke the [Curator](../personal-agent-engineering-curator/SKILL.md) only on request.
 
 ## 8. Final output / 最终汇报保持四行左右
 
