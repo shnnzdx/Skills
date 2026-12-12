@@ -60,6 +60,36 @@ Order is flexible. Do not add sections simply because this list exists.
 
 **Length guidance, not quotas:** lead experience usually 3–5 bullets; secondary experience 1–2; major project 3–4 (or more if warranted). English bullets often work at roughly 20–30 words, preferably 1–2 visual lines. These are defaults, **not** reasons to remove critical meaning or override the user's specified counts. For early-career English resumes, try a readable one-page layout first; use two balanced pages when justified, rather than shrinking text excessively.
 
+## Evidence discovery, quantitative strength, and natural wording
+
+### Before drafting: actively mine the evidence
+When the user supplies a repository, document collection, project archive, or updated source, inspect it rather than reusing old resume bullets. Start with the relevant directory/index, then read the actual problem/requirements, decision records, implementation, acceptance, operational reports, and latest release records. For a rapidly evolving project, distinguish the current product from historical behavior and verify which version was actually released. Do not claim an exhaustive audit when only selected sources were read; do not rely on a filename, LFS pointer, or previous summary as if it were original content.
+
+For each potential highlight, construct a compact internal evidence ledger: problem/business stakes | baseline and unit | candidate's role and action | outcome and status | source path/section/version/date | metric class, calculation, and limitations. Reuse it across role variants without changing facts. Treat an explicit user ownership clarification as evidence of contribution, but not as proof of unique authorship of every artifact or independent implementation of every team/agent task. If sources disagree, reconcile their scope or flag uncertainty; do not silently choose the most impressive number.
+
+If the user says "not enough data", search deeper before merely rewording: examine baseline vs. outcome, actual logs/records, problem magnitude, comparison scenarios, cost structure, counts, time, denominators, and acceptance evidence. A generic feature count or test count is not a substitute for a discoverable business or operational result. If evidence is inaccessible or absent, disclose it and use the strongest defensible alternative.
+
+### Quantification hierarchy and boundaries
+Prefer role-relevant data: measurable business/user/operational outcomes first; quantified problem magnitude plus validated improvement next; scoped experiments, functional acceptance, research coverage and delivered artifacts next. Do not force a number into every bullet, but when the user asks for quantified accomplishments, make a deliberate effort to find one meaningful number for each distinct contribution. Prefer two related baseline/result figures over a collection of unrelated counts. Include units, relevant period, population and measurement scope as compactly as possible.
+
+- Actual billing vs. gross resource consumption vs. credits/net spend vs. modeled budget: never equate them. A pricing-assumption comparison or illustrative 2.5x forecast difference is not measured prediction error or savings.
+- Resource count/configuration vs. resource utilization vs. cost: a 99% reduction in idle configured instances is not a 99% bill reduction. An estimated full-day running cost is not proven daily waste. Distinguish idle baseline from peak capacity, and manual workflow coverage from universal automation.
+- For a relative decrease use (baseline − result) / baseline; check comparable units, measurement conditions and rounding. A few controlled latency samples are not production P95 or a generalized performance benchmark. Say "in controlled tests" in the bullet itself, not only in a footnote.
+- AI evaluation: separate deterministic/mock Golden Dataset results, real-model smoke tests, offline adapter comparison, and real-user A/B experiments. Test pass rates are not model accuracy or user satisfaction. Report measured latency only for the tested scope; estimated token cost is not billed cost.
+- Product analytics: defining a metric, implementing instrumentation, validating synthetic events, verifying production persistence and observing real-user conversion are distinct milestones. Pre-launch or zero-user products can still show validated product workflows, quality and delivery, but not adoption, retention or revenue.
+- Research: count records, cases, vendors, documents, or slides with accurate denominators. Raw rows are not unique customers or verified deals; do not add overlapping datasets as a deduplicated total. Distinguish research coverage from downstream customer or commercial impact.
+- Keep projected, estimated, illustrative, controlled-test and historical qualifiers in the resume wording when material; never rely only on surrounding commentary to repair a misleading claim.
+
+### Role adaptation without fabrication
+Read the supplied JD and rank its core capabilities. Choose distinct evidence-backed stories, then change emphasis, not facts. For engineering, foreground implementation and reliability; for product roles, foreground problem discovery, user/business needs, product decisions, scope/prioritization, workflow and evaluation; for research/consulting, foreground comparative analysis, evidence synthesis and decision support; for sales/solutions, foreground business value and genuine stakeholder communication. These are examples, not a fixed rubric. For AI product roles, separate product design, AI workflow/prompt/context/guardrails, evaluation and iteration; don't claim RAG, multimodality, training, formal research interviews, or customer discovery unless evidenced. Public PM frameworks can inform competency mapping, not serve as evidence that a candidate practiced every framework.
+
+An official title must remain truthful: a functional subtitle or parenthetical focus can explain product/solutions responsibilities without claiming a different HR title. Explicitly distinguish product ownership, coordination, implementation by teammates or coding agents, and the candidate's own review/acceptance/release decisions. Respect confidentiality; do not publish internal cost data, contacts, credentials, private source links or proprietary artifacts without authorization.
+
+### Final copy and feedback loop
+Use Problem → Action → Result as an internal reasoning model, not a mandatory sentence opening. Vary natural openings: action-led, discovery-led, decision-led, or result-led. Avoid every Chinese bullet beginning with “针对……问题” or English equivalents such as “To address…”; avoid repetitive “effectively”, “empowered”, and unsupported “significantly”. One bullet = one story, with a short theme label if useful. Keep it scan-friendly; typically 20–30 English words or roughly 1–2 visual lines when practical, but preserve meaningful qualifiers. Cut weaker details before removing the business problem or strong result.
+
+When the user requests four bullets, prioritize exactly four independent contributions rather than compressing unrelated achievements into one bullet or adding a fifth. Carry forward accepted user edits and preferences across sections. When the user deletes a metric or changes wording, treat the edited draft as the working baseline; do not restore it without a reason. Give copy-ready text first; add a brief source/metric note for genuinely material caveats or when asked. Keep a deeper evidence ledger for interviews, not in the resume. Skills must match both the target and supported capability level: separate hands-on, researched/familiar, and proposed-only; do not list every JD keyword. A final read should sound like a candidate, not a repeated template.
+
 ## Writing accomplishments
 Start with a concrete action verb and identify the most meaningful change.
 
@@ -218,6 +248,36 @@ Invent results; turn research into hands-on operations; upgrade proposals into d
 默认参考：核心工作 3–5 条，次要经历 1–2 条，核心项目 3–4 条。英文 Bullet 常以 20–30 词、视觉上 1–2 行为目标；中文同样尽量保持 1–2 行。**这不是硬性规定，不能凌驾于真实含义和用户指定条数之上。**
 
 早期职业阶段优先尝试可读的一页英文简历；内容确实丰富时用视觉均衡的两页，不靠缩小字体硬塞。
+
+## 深度证据挖掘、量化成果与自然表达
+
+### 先找证据，再写简历
+用户提供 GitHub 仓库、文档目录、项目记录或更新后的材料时，应先查看目录/索引，再读实际需求、决策、实施、验收、运营及最新发布记录，不能只复用旧简历或记忆。对快速迭代项目，区分历史与现行行为，核实对应版本是否真正上线。只读了相关文件就如实说明，不称已全面审计；文件名、LFS 指针、旧摘要不能代替原文。
+
+每条候选贡献内部建立简明证据账本：业务问题及规模｜基线和单位｜本人角色与行动｜结果及实施状态｜来源路径/章节/版本/日期｜指标类型、计算与限制。不同岗位版本共享事实，只改变重点。用户明确确认本人贡献可作为归属证据，但不能因此把团队或编码 Agent 的所有执行都称为本人独立手写。来源冲突时区分口径或标注待核实，不能挑最大的数字。
+
+用户反馈“数据太少”时，必须优先回到材料深挖：问题有多大、原先与后来差多少、为什么不一致、时间/成本/数量/分母、实际日志、对比场景及验收记录，而非只换措辞。测试数、功能数不能替代原本可找到的业务或运营成果。无法读取或确无数据时，说明限制，改用最强可证实的交付证据。
+
+### 量化数据的优先级与边界
+优先选择与目标岗位相关的真实业务、用户或运营结果；其次是量化问题规模与已验证改善；再其次是限定范围的实验、功能验收、研究覆盖规模及交付物。用户要求量化时，主动为每条独立贡献寻找有意义的数字，不强制凑数。优先保留相互关联的基线与结果，而不是堆不相关统计。尽可能简明注明单位、时间范围、样本及测量场景。
+
+- 实际账单、抵扣前资源消耗、Credits、净支出、预算模型是不同口径。算例中2.5倍的预测差异不是实测误差或节省金额。
+- 实例配置数量、资源利用率、实际费用分别计算。空闲实例配置减少99%不等于账单下降99%；全天运行成本估算不等于实际每日浪费。区分峰值与空闲基线、手动触发流程与全部任务自动化。
+- 降幅=(基线−结果)/基线，核对单位、可比条件和四舍五入。少量受控延迟样本不是生产 P95 或普遍性能提升。重要限定词（如“受控测试中”）须写进正文，不只放在事后说明。
+- AI 评估：确定性/Mock Golden Dataset、真实模型冒烟、离线框架 A/B、真实用户 A/B 分开。测试通过率不等于模型准确率或满意度；实测延迟仅适用于对应场景；估算 Token 成本不等于账单。
+- 产品数据：定义指标、实现埋点、合成数据验证、生产持久化验证、真实用户转化是不同里程碑。无真实用户的项目可写产品闭环、质量验证、上线，不虚构增长、留存或收入。
+- 咨询及市场研究：记录数、案例数、厂商数、报告页数按实际单位统计；非空行不等于独立客户或中标项目；重叠数据集不能称为已去重合计。研究规模不等于已产生商业收益。
+- 预计、估算、演示算例、受控实验及历史口径等重要限制必须保留在简历正文，不能仅靠正文后的解释纠正夸大表述。
+
+### 岗位适配与责任归属
+先拆解 JD 的核心能力，再从事实账本选择不同故事，而非机械替换标题和关键词。工程侧重实施和可靠性；产品侧重需求/痛点、产品判断、功能范围与优先级、工作流、评估及迭代；咨询研究侧重横向比较、信息综合和决策支持；销售/解决方案侧重商业价值与真实沟通。以上只是示例，不绑定岗位。AI PM 可以突出 Prompt、Workflow、上下文、工具调用、人机协作及评估，但未实践的 RAG、多模态、模型训练、用户访谈等不得写成实际成果。外部产品管理方法论可用于能力拆解，不是候选人做过全部方法的证据。
+
+正式职位名称必须真实；可用括号说明实际职能方向，不把内部工作职能直接冒充 HR 职位。区分本人产品决策、组织协调、审查验收与团队/编码 Agent 的具体执行。对内部成本、客户信息、私有仓库及专有资料保持保密，不擅自公开；不写入凭证或私人联系方式等无关敏感数据。
+
+### 成稿自然度与反馈继承
+“起因—过程—结果”是内部思考结构，不是每条固定句式。交替使用行动、发现、决策、结果等自然开头，避免每条都以“针对……问题”起句，避免堆砌“赋能、显著提升、有效推动”等没有证据的套话。一条 Bullet 只讲一件事情；必要时短主题加粗。尽量让人快速扫读，英文通常20–30词、视觉1–2行，中文同样紧凑；先删弱细节而非关键事实、结果或必要限定。
+
+用户要求四条就严格筛选四项独立贡献，不将无关工作硬塞在一起或另加第五条。延续已经认可的语气、长度和排版；用户手动删除的指标、改过的措辞以编辑后草稿为准，不无故恢复。先交付完整可复制文本，再按需附简短证据/口径说明；完整证据账本留作面试深挖。Skills 按岗位能力和真实掌握程度分组，区分实操、研究/了解、仅方案设计，不盲目覆盖 JD。最终通读，确保像自然的候选人表达，而非流水线模板。
 
 ## Bullet 写法
 参考表达：
