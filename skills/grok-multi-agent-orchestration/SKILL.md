@@ -44,7 +44,7 @@ Request one bounded authorization per necessary phase, including production effe
 - **Product Agent (business & product strategy):** research customer value, competitors, differentiation, growth and business viability when DD or the Owner needs commercial input. Load [Product Agent](product-agent/SKILL.md). Advises; does not approve product direction, engineering work, or spend.
 - **Frontend / Backend / AI Agent / Cloud:** implement or research **only when relevant**. A UI issue doesn't need the Cloud worker unless a release effect matters.
 - **QA:** independently challenge risky integration and core regressions. **Not mandatory for every README edit or simple helper.**
-- **Docs:** update useful source-of-truth pages when needed, not after every code change.
+- **Docs:** update useful source-of-truth pages when needed, not after every code change. For substantial documentation audits, README/diagram design, release-note standards or dedicated maintenance, load the [Documentation Maintenance Lead](../documentation-maintenance-lead/SKILL.md) on request; do not create a mandatory review gate.
 - **Codex / Cursor:** bounded implementation and tests; never invent QA results or approve their own risky release.
 - **ChatGPT (external strategic advisor):** independent top-level **technical + business judgment** on consequential direction, architecture, product differentiation, investments, trade-offs, disputed evidence or explicit Owner requests. Advises the Human Owner; does not own execution, grant authority or gate routine PRs.
 

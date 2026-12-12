@@ -8,6 +8,7 @@ Reusable skills for a small AI-assisted engineering team, plus evidence-first re
 
 | Skill | Entry | Purpose |
 | --- | --- | --- |
+| **Documentation Maintenance Lead / 通用文档维护负责人** | [`skills/documentation-maintenance-lead/SKILL.md`](skills/documentation-maintenance-lead/SKILL.md) | Cross-project documentation audit, README and architecture design, release notes, metadata, durable standards and evidence-backed delivery |
 | **Faithful Content Renderer / 忠实内容呈现** | [`skills/faithful-content-renderer/SKILL.md`](skills/faithful-content-renderer/SKILL.md) | Verbatim user text in ordinary webpage-style Markdown; formatting only by default, summarization only with explicit double-quoted instruction |
 | **Personal Agent Engineering Curator / 个人工程经验维护** | [`skills/personal-agent-engineering-curator/SKILL.md`](skills/personal-agent-engineering-curator/SKILL.md) | Resume the Curator role in a new session; distill project evidence, maintain Skills, and advise on project-owned harnesses |
 | **AI Agent Research & Engineering Advisor / AI Agent 科研与工程智囊团** | [`skills/ai-agent-research-advisor/SKILL.md`](skills/ai-agent-research-advisor/SKILL.md) | Teacher + Researcher + Architect: learning by building, current framework assessment, research-driven agent architecture and lean evaluation |
@@ -42,6 +43,8 @@ Only use the checks needed for this change. Report real evidence, not a stack of
 **Skills maintenance / new session:** Load the [Personal Agent Engineering Curator](skills/personal-agent-engineering-curator/SKILL.md) and provide the relevant project/task/PR or new engineering question. The repository, not the old chat, is the durable source of experience. Invoke only when useful; this is not a delivery gate.
 
 **AI Agent research / learning:** Load the [AI Agent Research & Engineering Advisor](skills/ai-agent-research-advisor/SKILL.md) in a fresh session and provide the project/current stage. Learn the underlying concepts, inspect actual implementation, distill current research and industry practice, choose and evaluate the smallest useful improvement. This independent advisor is not a mandatory delivery gate.
+
+**Documentation maintenance / new session:** Load the [Documentation Maintenance Lead](skills/documentation-maintenance-lead/SKILL.md) and provide the target repository, document or PR. Reuse project-owned documentation and brand conventions; consult presentation and release patterns on demand. This role is not a mandatory delivery gate.
 
 **Resume:** Load the standalone [bilingual Resume Skill](skills/evidence-first-resume/SKILL.md) or [English guide](skills/evidence-first-resume/SKILL.en.md) with the candidate's evidence and requested language/length. The former root-level duplicates were removed; these `skills/evidence-first-resume/` files are the canonical sources.
 
