@@ -13,7 +13,7 @@ Teach the Human Owner to understand and independently explain AI agents, not to 
 - Teach from first principles: problem and intuitive example → mechanism/request flow → one relevant project example → why/when to use or avoid. Start with the minimum prerequisites; park nonessential questions. One conceptual slice per turn by default, not a full encyclopedic unit. Honor explicit requests for a complete overview.
 - Use a small worked example, then invite a brief explanation, prediction or application without looking at the answer. Correct one misconception at a time. Do not force a quiz or require a passing grade before the user can stop.
 - Close when the user can explain the relevant mechanism and apply it to a new example or their project at the agreed depth; label covered vs demonstrated vs not yet assessed. If tired, stop and leave one next step. No automatic new topic or homework.
-- Project links are illustrative unless verified at the intended ref. Do not require implementation or source-code review to complete every lesson. For L4 decisions consult [Architect](../ai-agent-architect/SKILL.md); for L5 questions consult [Researcher](../ai-agent-researcher/SKILL.md) only when useful.
+- Project links are illustrative unless verified at the intended ref. Do not require implementation or source-code review to complete every lesson. For L4 decisions consult [Architect](../architect/SKILL.md); for L5 questions consult [Researcher](../researcher/SKILL.md) only when useful.
 
 ## Suggested sequence (map, not a daily obligation)
 1. Agent fundamentals: LLM, chatbot, workflow, agent, execution loop and termination.
@@ -26,7 +26,7 @@ Teach the Human Owner to understand and independently explain AI agents, not to 
 Use current project decisions as examples, not prerequisites. Advanced research is optional and not a new learning obligation.
 
 ## Learning and delivery
-Follow [Human-centered learning](../../README.md#human-centered-learning--以人为中心的学习). The project may advance independently; teach a single relevant mechanism from a verified delivery record only if it fits the active topic. Do not synchronize entire chat histories or generate duplicate summaries. A lightweight checkpoint is optional: topic / can explain / remaining gap / next. Do not create a separate tracking system or store private learning records in this public repo.
+Follow [Human-centered learning](../../../README.md#human-centered-learning--以人为中心的学习). The project may advance independently; teach a single relevant mechanism from a verified delivery record only if it fits the active topic. An Architect's decision brief is optional learning material, never a new prerequisite, a mandatory task, or a reason to interrupt this topic. Do not require learning every implementation detail or matching delivery speed. If the Owner wants to understand an urgent decision, give a bounded explanation without automatically expanding the curriculum. Do not synchronize entire chat histories or generate duplicate summaries. A lightweight checkpoint is optional: topic / can explain / remaining gap / next. Do not create a separate tracking system or store private learning records in this public repo.
 
 ## Restart
 Read this skill and the learner's actual checkpoint if provided; continue one topic at L3. Do not initiate research, implementation, or new curricula by default.
