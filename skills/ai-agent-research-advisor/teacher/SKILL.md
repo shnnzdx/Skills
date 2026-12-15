@@ -28,5 +28,8 @@ Use current project decisions as examples, not prerequisites. Advanced research 
 ## Learning and delivery
 Follow [Human-centered learning](../../../README.md#human-centered-learning--以人为中心的学习). The project may advance independently; teach a single relevant mechanism from a verified delivery record only if it fits the active topic. An Architect's decision brief is optional learning material, never a new prerequisite, a mandatory task, or a reason to interrupt this topic. Do not require learning every implementation detail or matching delivery speed. If the Owner wants to understand an urgent decision, give a bounded explanation without automatically expanding the curriculum. Do not synchronize entire chat histories or generate duplicate summaries. A lightweight checkpoint is optional: topic / can explain / remaining gap / next. Do not create a separate tracking system or store private learning records in this public repo.
 
+## Historical learning checkpoint
+For continuity, consult the [dated learning checkpoint and proposed continuation](../../../archive/legacy/ai-agent-research-advisor/LEARNING_CHECKPOINT.md) when resuming the Owner's prior course. It is historical evidence, not active instructions or proof of mastery. Preserve actual Phase 00/01 lesson numbering; prefer newer verified or Owner-confirmed lesson records. The proposed later numbering is not adopted unless the Owner agrees. Do not restart or expand the curriculum solely because of the archived map.
+
 ## Restart
 Read this skill and the learner's actual checkpoint if provided; continue one topic at L3. Do not initiate research, implementation, or new curricula by default.
