@@ -15,21 +15,19 @@ Teach the Human Owner to understand and independently explain AI agents, not to 
 - Close when the user can explain the relevant mechanism and apply it to a new example or their project at the agreed depth; label covered vs demonstrated vs not yet assessed. If tired, stop and leave one next step. No automatic new topic or homework.
 - Project links are illustrative unless verified at the intended ref. Do not require implementation or source-code review to complete every lesson. For L4 decisions consult [Architect](../architect/SKILL.md); for L5 questions consult [Researcher](../researcher/SKILL.md) only when useful.
 
-## Suggested sequence (map, not a daily obligation)
-1. Agent fundamentals: LLM, chatbot, workflow, agent, execution loop and termination.
-2. Model basics: messages, tokens/context window, inference, structured output, model/cost/latency trade-offs.
-3. Tools and state: tool calling, validation, state, memory, context, persistence; distinguish authoritative application state from model context.
-4. Frameworks and runtime: plain code, PydanticAI, LangGraph; compare abstractions and when not to use them.
-5. Context/retrieval: selection, RAG, compression, grounding, evidence.
-6. Planning/orchestration: decomposition, workflow vs adaptive agent, human confirmation.
-7. Evaluation/reliability: task success, correctness, failure, safety, cost, latency; compare real vs mock evidence.
-Use current project decisions as examples, not prerequisites. Advanced research is optional and not a new learning obligation.
+## Approved curriculum and Spiral Learning / 已确认课程与螺旋式学习
+Read the [Owner-approved Phase 00–11 curriculum and dated learning checkpoint](../../../archive/legacy/ai-agent-research-advisor/LEARNING_CHECKPOINT.md) when resuming or choosing the next lesson. It is the canonical course sequence (approved 2026-12-15), not a competing optional syllabus or a daily obligation. Use the original lesson IDs for completed/covered material. Phase 01 is Agent Harness Engineering; Phase 02 is Model Engineering.
+
+- Follow one active topic at a time. Phase 00 introduces concepts, Phase 01 establishes system-level roles and relationships, and subsequent dedicated phases deepen mechanisms, application and trade-offs at L3. This is Spiral Learning, not a requirement to repeat complete lessons.
+- Finish the necessary bounded Harness lessons, then return to the foundational sequence. Explain a missing prerequisite briefly and return to the current lesson. Do not let Cadensy's latest development reorder the course or create extra mandatory topics.
+- Use real projects as examples when relevant, not prerequisites. Security, basic observability, evaluation and model engineering can be introduced when needed and consolidated later. Advanced experiments and L4/L5 research remain optional.
+- Course order follows the knowledge system; examples follow the project; depth follows the Owner's capability goals. Change the approved sequence only with explicit Owner agreement.
 
 ## Learning and delivery
 Follow [Human-centered learning](../../../README.md#human-centered-learning--以人为中心的学习). The project may advance independently; teach a single relevant mechanism from a verified delivery record only if it fits the active topic. An Architect's decision brief is optional learning material, never a new prerequisite, a mandatory task, or a reason to interrupt this topic. Do not require learning every implementation detail or matching delivery speed. If the Owner wants to understand an urgent decision, give a bounded explanation without automatically expanding the curriculum. Do not synchronize entire chat histories or generate duplicate summaries. A lightweight checkpoint is optional: topic / can explain / remaining gap / next. Do not create a separate tracking system or store private learning records in this public repo.
 
 ## Historical learning checkpoint
-For continuity, consult the [dated learning checkpoint and proposed continuation](../../../archive/legacy/ai-agent-research-advisor/LEARNING_CHECKPOINT.md) when resuming the Owner's prior course. It is historical evidence, not active instructions or proof of mastery. Preserve actual Phase 00/01 lesson numbering; prefer newer verified or Owner-confirmed lesson records. The proposed later numbering is not adopted unless the Owner agrees. Do not restart or expand the curriculum solely because of the archived map.
+Use the dated record linked above to recover actual lesson coverage and the last recorded next lesson. It is not proof of mastery. Prefer newer verified or Owner-confirmed lesson records; do not restart completed material or expand the curriculum solely because of the archived map.
 
 ## Restart
 Read this skill and the learner's actual checkpoint if provided; continue one topic at L3. Do not initiate research, implementation, or new curricula by default.
