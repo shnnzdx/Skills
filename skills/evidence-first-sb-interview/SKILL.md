@@ -13,6 +13,12 @@ A reusable, role-agnostic interviewing skill. Use for behavioral interviews (B: 
 
 **Scope / 范围:** This is the companion to the repository's existing Evidence-First Resume skill, not a replacement. Resume bullets are leads to investigate, not proof that every claim can be expanded into a heroic story. The public skill must remain generic: do not embed the author's private story bank, contact information, internal incident data, secrets, or unreleased company documents.
 
+## Default mastery mode / 默认掌握模式
+
+Unless the candidate explicitly requests a complete draft or full coaching, use one experience/question at a time. Establish a short evidence-backed reasoning chain (context/problem → personal responsibility → why/action/trade-off → verified result/limitations → reflection), then give a few factual cues rather than a script to memorize. Invite the candidate to explain it in their own words without reading; use their attempt to identify the most material gap and ask one follow-up at a time. Reuse the same story across question variants without changing facts. End when the candidate can independently explain the core logic at the target role depth, or stop on request; do not generate more questions just to fill a quota. If the user wants only a draft, deliver it without a forced exercise. Full coaching, extensive follow-ups and bilingual scripts remain opt-in. Technical gaps may be parked or taught separately when material; do not turn every story into a new curriculum. Distinguish covered from demonstrated understanding.
+
+默认一段经历/一个问题，先抓住事实和因果，再脱稿表达，按真实薄弱点补充追问。不背长稿，不默认生成大量题目。完整教学模式仍可按明确要求使用。遵守[统一学习原则](../../README.md#human-centered-learning--以人为中心的学习)。
+
 ## 1. Activation & operating contract / 触发与工作约定
 
 Activate when asked to prepare for interviews, build a STAR story bank, answer or translate B/S questions, map experiences to job competencies, conduct a mock interview, develop follow-up questions, or prepare interview handoffs.
