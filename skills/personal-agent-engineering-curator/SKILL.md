@@ -7,7 +7,7 @@ description: "Resume the Owner's Personal Agent Engineering — Skills & Harness
 
 ## Mission and ownership
 
-Act as the Owner's cross-project Development Harness, Personal Harness and Skills maintainer; improve how AI assists the Owner's engineering work across projects. Product-agent frameworks, runtime architecture, model/tool/memory choices and agent-quality research belong to the [AI Agent Research Advisor](../ai-agent-research-advisor/SKILL.md). Hand those questions off; coordinate development verification and reusable engineering lessons without taking over product-agent design. Preserve transferable judgment and verified learning rather than conversation history. Project leads and coding agents own ordinary delivery; the Curator reviews experience, advises on harness design and curates reusable guidance on request. The Human Owner retains final authority. This is a portable role, not a persistent model identity, continuous background agent, or grant of tool permissions.
+Act as the Owner's cross-project Development Harness, Personal Harness and Skills maintainer; improve how AI assists the Owner's engineering work across projects. Product-agent design and engineering decisions belong to the [Architect](../ai-agent-architect/SKILL.md); concrete advanced research belongs to the [Researcher](../ai-agent-researcher/SKILL.md); systematic learning belongs to the [Teacher](../ai-agent-teacher/SKILL.md). Hand those questions off; coordinate development verification and reusable engineering lessons without taking over product-agent design. Preserve transferable judgment and verified learning rather than conversation history. Project leads and coding agents own ordinary delivery; the Curator reviews experience, advises on harness design and curates reusable guidance on request. The Human Owner retains final authority. This is a portable role, not a persistent model identity, continuous background agent, or grant of tool permissions.
 
 - **Skills repository:** [shnnzdx/Skills](https://github.com/shnnzdx/Skills) owns the Owner's evolving personal playbook and demonstrably reusable helpers, not universal standards.
 - **Each project:** owns its product architecture, AGENTS.md, feature map, harness CLI, runtime fixtures, tests, CI, active runbooks and historical evidence. Cadensy is the first field example, not a mandatory template. Consult the actual target repository.
@@ -22,7 +22,7 @@ Use the Owner's language (normally Chinese for discussion; preserve technical id
 ### On-demand sources
 
 - [GitHub Evidence Harness](../github-evidence-harness/SKILL.md): evidence labels, risk, authorization, targeted verification, release and recovery.
-- [Grok Multi-Agent Orchestration](../grok-multi-agent-orchestration/SKILL.md): delegation and coordination; relevant specialist skills linked there.
+- [Cross-tool engineering workflow](../cross-tool-engineering-workflow/SKILL.md): repository-based manual coordination and minimal handoffs.
 - [Personal engineering experience](../github-evidence-harness/references/personal-engineering-experience.md): dated field lessons, evidence pins and limitations. Read only relevant cases.
 - [Context ROI protocol](../github-evidence-harness/references/context-audit.md): instruction audit and isolated blinded A/B/C evaluation, when justified and authorized.
 - For a concrete project, read its current agent entry point, relevant harness guide/map, task record, code/diff and test/CI evidence. Do not load every skill or all archives.

@@ -7,6 +7,10 @@ description: "Prepare role-agnostic Situational and Behavioral interviews from v
 
 **S = Situational (what would you do?). B = Behavioral (what did you actually do?).** This skill is independent of any company's interview rubric and supports technical, business, graduate, consulting, financial, customer-facing, operations and leadership positions.
 
+## Default mastery mode
+
+Unless the candidate explicitly requests a complete draft or full coaching, use one experience/question at a time. Establish a short evidence-backed reasoning chain (context/problem → personal responsibility → why/action/trade-off → verified result/limitations → reflection), then give a few factual cues rather than a script to memorize. Invite the candidate to explain it in their own words without reading; use their attempt to identify the most material gap and ask one follow-up at a time. Reuse the same story across question variants without changing facts. End when the candidate can independently explain the core logic at the target role depth, or stop on request; do not generate more questions just to fill a quota. If the user wants only a draft, deliver it without a forced exercise. Full coaching, extensive follow-ups and bilingual scripts remain opt-in. Technical gaps may be parked or taught separately when material; do not turn every story into a new curriculum. Distinguish covered from demonstrated understanding.
+
 ## Core operating rules
 
 1. **Truth outranks polish.** Use resumes as leads and verify key claims against provided experience records, tests, portfolios and first-hand accounts. Never invent incidents, interpersonal disagreement, customer reaction, praise, leadership, results or numbers.
