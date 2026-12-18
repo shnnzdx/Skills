@@ -83,6 +83,8 @@ Completion means agreed behavior delivered, required checks passed, material fin
 
 Use exact commit SHAs on a PR or release summary; there's no need to print SHAs in every design chat or small status ping. For published test counts, use a run log or reproducible local result, not guesswork. If CI logs are 403, write `UNKNOWN` for the transcript; don't repeatedly block routine work when verified local checks and the Owner's policy allow proceeding. If exact CI test-name proof is an acceptance criterion for that task, obtain it or explicitly note that criterion remains unmet.
 
+For mixed model and program execution, reconcile the summary with the runtime budget ledger. Separate requested, blocked, charged and external operations. Count outputs where they are actually installed, including automatic writes. A missing model tool event alone cannot establish that no output exists. For a policy-related block, compare the authorized template with the exact request built at the boundary using sanitized fixtures. Test a legitimate overlap and an unauthorized extension together.
+
 **Never equate:** code written with merged; CI green with all tests executed; ECR built with ECS deployed; static grep with browser E2E; proposal with implemented production behavior.
 
 ## 3. Permissions: simple in daily conversation / 日常不逐项报 G0–G5
